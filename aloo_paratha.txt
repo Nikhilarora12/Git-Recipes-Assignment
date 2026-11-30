@@ -1,0 +1,14 @@
+Recipe: Aloo Paratha
+
+Ingredients:
+- Wheat flour
+- Boiled potatoes
+- Green chilli
+- Coriander
+- Spices
+
+Instructions:
+1. Prepare potato stuffing.
+2. Make dough using wheat flour.
+3. Fill the dough with stuffing.
+4. Roll and cook on a tawa.
